@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="SOLID_Fundamentals/SOLID_Fundamentals.csproj" />
+  <Project Path="SOLID_Refactored/SOLID_Refactored.csproj" />
+</Solution>
